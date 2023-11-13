@@ -31,7 +31,24 @@ _Learned:_
 
 ### WEEK THREE
 _Did:_
-1. 
+1. Data transformation (movies clustered in quarters, computed percentage of female crew members);
+2. Made an x-axis;
+3. Loaded circles with size based on data;
+4. Positioned circles on x-axis.
 
 _Learned:_
+1. Status (export and import);
+2. Data transformation in code;
+3. Transitions + animations;
+4. Scaling.
+
+### WEEK FOUR
+_Did:_
+1. Assigned color gradient fills based on data;
+2. 
+3.
+
+_Learned:_
+1.
 2.
+3.
