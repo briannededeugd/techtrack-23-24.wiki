@@ -49,6 +49,6 @@ _Did:_
 3.
 
 _Learned:_
-1.
-2.
+1. Async & Await;
+2. API (types)
 3.
