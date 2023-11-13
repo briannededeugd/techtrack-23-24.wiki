@@ -5,7 +5,6 @@
 ## 🎨 Practice Assignments
 1. [Week One: Tuesday](https://github.com/briannededeugd/techtrack-23-24/wiki/Week-One:-Tuesday)
 2. [Week One: Thursday](https://github.com/briannededeugd/techtrack-23-24/wiki/Week-One:-Thursday)
-3. [Week Three: Monday](https://github.com/briannededeugd/techtrack-23-24/wiki/Week-Three:-Monday)
 
 ## 🛩️ Guest Lectures
 1. [SVG's by Vincent Vijn](https://github.com/briannededeugd/techtrack-23-24/wiki/SVG's-by-Vincent-Vijn)
