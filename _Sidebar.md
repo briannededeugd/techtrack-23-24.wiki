@@ -12,7 +12,7 @@
 
 ## 💻 Code Structure and Configuration
 1. [Data Structure]()
-2. [Version Control and Dev Environment]()
+2. [Version Control & Dev Environment](https://github.com/briannededeugd/techtrack-23-24/wiki/Version-Control-&-Dev-Environment)
 3. [Deployment]()
 
 ## 🛩️ Guest Lectures
