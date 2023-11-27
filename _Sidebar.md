@@ -1,3 +1,6 @@
+## 🏡 Home
+[Home (+ Instructions)](https://github.com/briannededeugd/techtrack-23-24/wiki)
+
 ## 👩🏽‍💻 Research and Concepting
 1. [Idea Generation](https://github.com/briannededeugd/techtrack-23-24/wiki/Idea-Generation)
 2. [Chosen Concept & Dataset](https://github.com/briannededeugd/techtrack-23-24/wiki/Chosen-Concept-&-Dataset)
