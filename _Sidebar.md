@@ -11,7 +11,7 @@
 2. [Week One: Thursday](https://github.com/briannededeugd/techtrack-23-24/wiki/Week-One:-Thursday)
 
 ## 💻 Code Structure and Configuration
-1. [Application Structure)()
+1. [Application Structure](https://github.com/briannededeugd/techtrack-23-24/wiki/Application-Structure)
 2. [Data Structure]()
 3. [Version Control and Dev Environment]()
 4. [Deployment]()
