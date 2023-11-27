@@ -11,10 +11,9 @@
 2. [Week One: Thursday](https://github.com/briannededeugd/techtrack-23-24/wiki/Week-One:-Thursday)
 
 ## 💻 Code Structure and Configuration
-1. [Application Structure](https://github.com/briannededeugd/techtrack-23-24/wiki/Application-Structure)
-2. [Data Structure]()
-3. [Version Control and Dev Environment]()
-4. [Deployment]()
+1. [Data Structure]()
+2. [Version Control and Dev Environment]()
+3. [Deployment]()
 
 ## 🛩️ Guest Lectures
 1. [SVG's by Vincent Vijn](https://github.com/briannededeugd/techtrack-23-24/wiki/SVG's-by-Vincent-Vijn)
