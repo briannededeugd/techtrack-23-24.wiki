@@ -45,10 +45,33 @@ _Learned:_
 ### WEEK FOUR
 _Did:_
 1. Assigned color gradient fills based on data;
-2. 
-3.
+2. Fixed the hover tooltip positioning;
+3. Added a bar chart for men and women in Oscars;
 
 _Learned:_
 1. Async & Await;
-2. API (types)
-3.
+2. API (types);
+3. Tooltips;
+
+### WEEK FIVE
+_Did:_
+1. Added filter function to the bar chart;
+2. Changed website styling / custom fonts;
+3. Made new website background;
+
+_Learned:_
+1. Filtering;
+2. bind{this}
+
+### WEEK SIX
+_Did:_
+1. Made a progress bar;
+2. Added a conclusion;
+3. Refactoring;
+4. Simplified data;
+5. Published site with Vercel;
+
+_Learned:_
+1. Vercel;
+2. Refactoring;
+3. Simplifying / changing json files using fs.
