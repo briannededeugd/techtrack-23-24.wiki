@@ -13,4 +13,5 @@
 
 ## 🔖 Personal
 1. [Progress](https://github.com/briannededeugd/techtrack-23-24/wiki/Progress)
-2. [Resources](https://github.com/briannededeugd/techtrack-23-24/wiki/Resources)
+2. [Reflection](https://github.com/briannededeugd/techtrack-23-24/wiki/Reflection)
+3. [Resources](https://github.com/briannededeugd/techtrack-23-24/wiki/Resources)
