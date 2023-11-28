@@ -18,7 +18,7 @@
 ## 🛩️ Guest Lectures
 1. [SVG's by Vincent Vijn](https://github.com/briannededeugd/techtrack-23-24/wiki/SVG's-by-Vincent-Vijn)
 2. [Async & Await by Danny de Vries](https://github.com/briannededeugd/techtrack-23-24/wiki/Async-&-Await-by-Danny-de-Vries)
-3. [Data Visualisation by Rijkswaterstaat]()
+3. [Data Visualisation by Rijkswaterstaat](https://github.com/briannededeugd/techtrack-23-24/wiki/Data-Visualisation-by-Rijkswaterstaat)
 4. [D3 by Daniel](https://github.com/briannededeugd/techtrack-23-24/wiki/D3-by-Guest-Speaker-Daniel)
 
 ## 🔖 Personal
