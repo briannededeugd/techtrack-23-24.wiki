@@ -13,7 +13,7 @@
 ## 💻 Code Structure and Configuration
 1. [Data Structure](https://github.com/briannededeugd/techtrack-23-24/wiki/Data-Structure)
 2. [Version Control](https://github.com/briannededeugd/techtrack-23-24/wiki/Version-Control)
-3. [Deployment]()
+3. [Deployment](https://github.com/briannededeugd/techtrack-23-24/wiki/Deployment)
 
 ## 🛩️ Guest Lectures
 1. [SVG's by Vincent Vijn](https://github.com/briannededeugd/techtrack-23-24/wiki/SVG's-by-Vincent-Vijn)
