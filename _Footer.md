@@ -1,0 +1,1 @@
+Brianne de Deugd | 500869137 | Information Design Tech Track | Academic Year 2023 - 2024, Fall Semester
