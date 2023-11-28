@@ -18,7 +18,7 @@ I'm especially inspired by his tendency to use organic forms and sectioning off 
 
 ## Sketches
 See my very first sketches for this project below:<br>
-
+<img width="900" alt="Screenshot 2023-11-28 at 21 35 05" src="https://github.com/briannededeugd/techtrack-23-24/assets/92082302/43edf709-0f8e-48d4-8a13-26eb9cc96a02">
 
 See my refined sketches for this project below:<br>
 <img width="250" src="https://github.com/briannededeugd/techtrack-23-24/assets/92082302/b5e626d1-0034-42e4-b66f-bcb0db76b722">
@@ -26,3 +26,4 @@ See my refined sketches for this project below:<br>
 <img width="250" src="https://github.com/briannededeugd/techtrack-23-24/assets/92082302/6583c4ff-7502-421a-b234-07cbaca372d6">
 <img width="250" src="https://github.com/briannededeugd/techtrack-23-24/assets/92082302/6bbc602c-dc21-4f43-94fb-5c3a34208458">
 
+I'm trying not to hold onto these ideas too tightly, as I know they can always change, but this is the idea I start with!
