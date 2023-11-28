@@ -8,7 +8,7 @@ I'm not sure if it's necessarily a bad thing, but during these weeks I have lear
 
 During this project, I've tried to stay focused on the bigger picture. After all, I had to remember that I only had six weeks to learn things, and I chose to dedicate my time to stay focused on truly learning those things, rather than proving I had through advanced methods.
 
-I learned to be proud of the fact that I had created bubbles and their corresponding tooltips and transforming data to get the x-axis I wanted, rather than staying hung up on those icons. I do think, in retrospect, that it didn't have to be one or the other. I could've been more persistent, spent a little more time researching and ask a few more questions to achieve what I desired. I'm still actively looking for the balance between giving up and pushing forwards.
+I learned to be proud of the fact that I had created bubbles and their corresponding tooltips and transforming data to get the x-axis I wanted, rather than staying hung up on those icons. I do think, in retrospect, that it didn't have to be one or the other. I could've been more persistent, spent a little more time researching and asked a few more questions to achieve what I desired. I'm still actively looking for the balance between giving up and pushing forward.
 
 ## What I am proud of
 That being said, I think that I genuinely made something cool. I'm so impressed by what I managed to create, by the data I've transformed and all of the other "behind the scenes" things I did. And I just know that 'Female Representation in Cinema' is going to be a project I'll be looking back on with positive feelings.
