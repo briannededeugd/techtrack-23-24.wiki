@@ -65,7 +65,7 @@ With this code, I'd made a new json file containing only the data I needed, whic
 ]
 ```
 
-My site is fast as can be now, and something to definitively be proud of.
+My site is fast as can be now, and something to definitely be proud of.
 
 ## Oscars
 The Oscars data was pretty much the golden child. It loaded super fast despite its volume. Probably because its data looked like this:
