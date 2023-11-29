@@ -8,6 +8,7 @@
 6. Gradio-App. (z.d.). DOMException: The operation was aborted – seems related to batch size · Issue #2391 · Gradio-App/Gradio. GitHub. https://github.com/gradio-app/gradio/issues/2391
 7. Grouping Data | D3 by Observable. (z.d.). https://d3js.org/d3-array/group
 8. Horizontal scroll section with progress bar. (2023, 12 september). Forum | Webflow. https://discourse.webflow.com/t/horizontal-scroll-section-with-progress-bar/253998/3
-9. Schmidt, K. (2021, 7 december). Show data on mouse-over with D3.js - KJ Schmidt - Medium. Medium. https://medium.com/@kj_schmidt/show-data-on-mouse-over-with-d3-js-3bf598ff8fc2
-10. Scroll down button animation not working. (z.d.). Stack Overflow. https://stackoverflow.com/questions/48870986/scroll-down-button-animation-not-working
+9. Make tooltip appear above everything else? (2022, May 7). The freeCodeCamp Forum. https://forum.freecodecamp.org/t/make-tooltip-appear-above-everything-else/507637/10
+10. Schmidt, K. (2021, 7 december). Show data on mouse-over with D3.js - KJ Schmidt - Medium. Medium. https://medium.com/@kj_schmidt/show-data-on-mouse-over-with-d3-js-3bf598ff8fc2
+11. Scroll down button animation not working. (z.d.). Stack Overflow. https://stackoverflow.com/questions/48870986/scroll-down-button-animation-not-working
 
